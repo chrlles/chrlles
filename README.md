@@ -16,7 +16,7 @@ Neste repositório, você encontrará projetos práticos focados em:
 ### 📚 O que estou estudando no momento
 * Estatística Aplicada
 * Machine Learning & Modelagem Preditiva
-* Banco de Dados (SQL & NoSQL) 
+* Banco de Dados (SQL) 
 
 
 
